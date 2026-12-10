@@ -1,6 +1,6 @@
 # Dự đoán tình trạng sức khỏe bằng cây quyết định ID3
 
-Ứng dụng desktop (Tkinter) dùng thuật toán cây quyết định ID3 để học từ một bộ dữ liệu CSV, sau đó dự đoán nhãn (ví dụ tình trạng sức khỏe) cho một trường hợp mới và hiển thị tập luật suy diễn mà cây đã học.
+Ứng dụng dùng thuật toán cây quyết định ID3 để học từ một bộ dữ liệu CSV, sau đó dự đoán nhãn (ví dụ tình trạng sức khỏe) cho một trường hợp mới và hiển thị tập luật suy diễn mà cây đã học.
 
 > Ứng dụng chỉ mang tính học tập và tham khảo, không thay thế chẩn đoán y khoa.
 
