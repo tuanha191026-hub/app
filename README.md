@@ -19,6 +19,7 @@
 ├── GiaoDien.py        # Giao diện Tkinter
 ├── CayQuyetDinh.py    # Thuật toán ID3, gán nhãn, xuất tập luật
 ├── QuanLyDuLieu.py    # Đọc CSV, kiểm tra dữ liệu, nạp file mới
+├── ChayUngDung.bat    # Khởi động nhanh
 ├── TienXuLy.py        # Làm sạch dữ liệu, chia khoảng cột số
 └── data/              # Chứa các file CSV (tự dùng, nằm cạnh chương trình)
 ```
@@ -31,7 +32,7 @@ Yêu cầu: Python 3 và thư viện `pandas`. Tkinter đi kèm sẵn với Pyth
 pip install pandas
 python Main.py
 ```
-
+Hoặc click ChayUngDung.bat 
 Khi mở lên, ứng dụng luôn ở trạng thái **"Chưa có dữ liệu"**. Bạn cần chọn hoặc nạp một bộ dữ liệu trước khi dự đoán. Nút **Dự đoán** bị khóa cho đến khi có dữ liệu. Ứng dụng **không ghi nhớ** file đã dùng lần trước.
 
 ## Giao diện chính
