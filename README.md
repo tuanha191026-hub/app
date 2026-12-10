@@ -33,6 +33,7 @@ pip install pandas
 python Main.py
 ```
 Hoặc click ChayUngDung.bat 
+```
 Khi mở lên, ứng dụng luôn ở trạng thái **"Chưa có dữ liệu"**. Bạn cần chọn hoặc nạp một bộ dữ liệu trước khi dự đoán. Nút **Dự đoán** bị khóa cho đến khi có dữ liệu. Ứng dụng **không ghi nhớ** file đã dùng lần trước.
 
 ## Giao diện chính
